@@ -17740,7 +17740,6 @@ DOMAIN-SUFFIX,whccb.com
 DOMAIN-SUFFIX,whee.com
 DOMAIN-SUFFIX,whhhealth.com
 DOMAIN-SUFFIX,whlovehome.com
-DOMAIN-SUFFIX,whois.pconline.com.cn
 DOMAIN-SUFFIX,wicresoft.com
 DOMAIN-SUFFIX,wildfirechat.net
 DOMAIN-SUFFIX,win007.com
