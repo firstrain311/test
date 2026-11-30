@@ -60,8 +60,6 @@ DOMAIN,123860.com
 DOMAIN,123912.com
 DOMAIN,123952.com
 DOMAIN,123957.com
-DOMAIN,123juzi.com
-DOMAIN,123juzi.net
 DOMAIN,123pan.cn
 DOMAIN,123pan.com
 DOMAIN,123panpay.com
@@ -8765,6 +8763,7 @@ DOMAIN,wooyun.org
 DOMAIN,woozooo.com
 DOMAIN,woread.com.cn
 DOMAIN,workbuddy.cn
+DOMAIN,workbuddy.host
 DOMAIN,workercn.cn
 DOMAIN,worktile.com
 DOMAIN,worldofship.cn
@@ -9703,8 +9702,6 @@ DOMAIN-SUFFIX,123860.com
 DOMAIN-SUFFIX,123912.com
 DOMAIN-SUFFIX,123952.com
 DOMAIN-SUFFIX,123957.com
-DOMAIN-SUFFIX,123juzi.com
-DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,123pan.cn
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,123panpay.com
@@ -17806,6 +17803,7 @@ DOMAIN-SUFFIX,wooyun.org
 DOMAIN-SUFFIX,woozooo.com
 DOMAIN-SUFFIX,woread.com.cn
 DOMAIN-SUFFIX,workbuddy.cn
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,workercn.cn
 DOMAIN-SUFFIX,worktile.com
 DOMAIN-SUFFIX,worldofship.cn
