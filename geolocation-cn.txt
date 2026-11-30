@@ -1986,6 +1986,9 @@ DOMAIN,chatdrama.net
 DOMAIN,chatglm.cn
 DOMAIN,chatqidian.cn
 DOMAIN,chatqidian.net
+DOMAIN,chatterfly.cn
+DOMAIN,chatterfly.tencent.com
+DOMAIN,chatterflycdn.com
 DOMAIN,chattext.cn
 DOMAIN,chatwrite.net
 DOMAIN,chatxiaoxiang.com
@@ -3700,6 +3703,7 @@ DOMAIN,gitcode.net
 DOMAIN,gitdrone.cn
 DOMAIN,gitee.com
 DOMAIN,gitee.io
+DOMAIN,giteeusercontent.com
 DOMAIN,gitv.cn
 DOMAIN,gitv.tv
 DOMAIN,gjgbdszt.cn
@@ -11531,6 +11535,9 @@ DOMAIN-SUFFIX,chatdrama.net
 DOMAIN-SUFFIX,chatglm.cn
 DOMAIN-SUFFIX,chatqidian.cn
 DOMAIN-SUFFIX,chatqidian.net
+DOMAIN-SUFFIX,chatterfly.cn
+DOMAIN-SUFFIX,chatterfly.tencent.com
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,chattext.cn
 DOMAIN-SUFFIX,chatwrite.net
 DOMAIN-SUFFIX,chatxiaoxiang.com
@@ -13128,6 +13135,7 @@ DOMAIN-SUFFIX,gitcode.net
 DOMAIN-SUFFIX,gitdrone.cn
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,gitv.cn
 DOMAIN-SUFFIX,gitv.tv
 DOMAIN-SUFFIX,gjgbdszt.cn
