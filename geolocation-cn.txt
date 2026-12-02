@@ -1428,6 +1428,7 @@ DOMAIN,bjctyiptv.cn
 DOMAIN,bjd.com.cn
 DOMAIN,bjinfobank.com
 DOMAIN,bjnews.com.cn
+DOMAIN,bjsubway.com
 DOMAIN,bjyouth.net
 DOMAIN,bkapigw.com
 DOMAIN,bkapps.com
@@ -2606,6 +2607,7 @@ DOMAIN,ctripgslb.net
 DOMAIN,ctripteam.com
 DOMAIN,ctsbw.com
 DOMAIN,ctsec.com
+DOMAIN,cttic.cn
 DOMAIN,ctvpost.com
 DOMAIN,ctwcdn.cn
 DOMAIN,ctxcdn.cn
@@ -3670,6 +3672,7 @@ DOMAIN,gcores.com
 DOMAIN,gdctyiptv.cn
 DOMAIN,gdjdxy.com
 DOMAIN,gdliontech.com
+DOMAIN,gdpass.com
 DOMAIN,gdrc.com
 DOMAIN,gdt.qq.com
 DOMAIN,gdtimg.com
@@ -3945,6 +3948,10 @@ DOMAIN,gzcqs.com
 DOMAIN,gzctyiptv.cn
 DOMAIN,gzjkoa.com
 DOMAIN,gzlzfm.com
+DOMAIN,gzmtr.cc
+DOMAIN,gzmtr.cn
+DOMAIN,gzmtr.com
+DOMAIN,gzmtrticket.com
 DOMAIN,gztv.com
 DOMAIN,gzurl.cn
 DOMAIN,gzwanju.com
@@ -5527,6 +5534,7 @@ DOMAIN,lingkou.com
 DOMAIN,lingkou.xyz
 DOMAIN,linglong.space
 DOMAIN,linglonglife.com
+DOMAIN,lingnanpass.com
 DOMAIN,lingshoujia.com
 DOMAIN,lingxigames.com
 DOMAIN,lingxing.com
@@ -7299,6 +7307,7 @@ DOMAIN,shengyizhuanjia.com
 DOMAIN,shenjing.com
 DOMAIN,shenmayouxi.com
 DOMAIN,shenzhenair.com
+DOMAIN,shenzhenmc.com
 DOMAIN,shenzhentong.com
 DOMAIN,sheui.com
 DOMAIN,shfft.com
@@ -7678,6 +7687,7 @@ DOMAIN,szhdy.com
 DOMAIN,szhk.com
 DOMAIN,szjlc.cn
 DOMAIN,szlcsc.com
+DOMAIN,szmc.net
 DOMAIN,sznews.com
 DOMAIN,szpgm.com
 DOMAIN,szse.cn
@@ -9334,6 +9344,7 @@ DOMAIN,youzhiyouxing.com
 DOMAIN,youzu.com
 DOMAIN,yowhale.com
 DOMAIN,yoyojie.com
+DOMAIN,yoyoticket.com
 DOMAIN,yoyou.com
 DOMAIN,ypppt.com
 DOMAIN,yqb.com
@@ -11093,6 +11104,7 @@ DOMAIN-SUFFIX,bjctyiptv.cn
 DOMAIN-SUFFIX,bjd.com.cn
 DOMAIN-SUFFIX,bjinfobank.com
 DOMAIN-SUFFIX,bjnews.com.cn
+DOMAIN-SUFFIX,bjsubway.com
 DOMAIN-SUFFIX,bjyouth.net
 DOMAIN-SUFFIX,bkapigw.com
 DOMAIN-SUFFIX,bkapps.com
@@ -12185,6 +12197,7 @@ DOMAIN-SUFFIX,ctripgslb.net
 DOMAIN-SUFFIX,ctripteam.com
 DOMAIN-SUFFIX,ctsbw.com
 DOMAIN-SUFFIX,ctsec.com
+DOMAIN-SUFFIX,cttic.cn
 DOMAIN-SUFFIX,ctvpost.com
 DOMAIN-SUFFIX,ctwcdn.cn
 DOMAIN-SUFFIX,ctxcdn.cn
@@ -13184,6 +13197,7 @@ DOMAIN-SUFFIX,gcores.com
 DOMAIN-SUFFIX,gdctyiptv.cn
 DOMAIN-SUFFIX,gdjdxy.com
 DOMAIN-SUFFIX,gdliontech.com
+DOMAIN-SUFFIX,gdpass.com
 DOMAIN-SUFFIX,gdrc.com
 DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,gdtimg.com
@@ -13410,6 +13424,10 @@ DOMAIN-SUFFIX,gzcqs.com
 DOMAIN-SUFFIX,gzctyiptv.cn
 DOMAIN-SUFFIX,gzjkoa.com
 DOMAIN-SUFFIX,gzlzfm.com
+DOMAIN-SUFFIX,gzmtr.cc
+DOMAIN-SUFFIX,gzmtr.cn
+DOMAIN-SUFFIX,gzmtr.com
+DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gztv.com
 DOMAIN-SUFFIX,gzurl.cn
 DOMAIN-SUFFIX,gzwanju.com
@@ -14912,6 +14930,7 @@ DOMAIN-SUFFIX,lingkou.com
 DOMAIN-SUFFIX,lingkou.xyz
 DOMAIN-SUFFIX,linglong.space
 DOMAIN-SUFFIX,linglonglife.com
+DOMAIN-SUFFIX,lingnanpass.com
 DOMAIN-SUFFIX,lingshoujia.com
 DOMAIN-SUFFIX,lingxigames.com
 DOMAIN-SUFFIX,lingxing.com
@@ -16506,6 +16525,7 @@ DOMAIN-SUFFIX,shengyizhuanjia.com
 DOMAIN-SUFFIX,shenjing.com
 DOMAIN-SUFFIX,shenmayouxi.com
 DOMAIN-SUFFIX,shenzhenair.com
+DOMAIN-SUFFIX,shenzhenmc.com
 DOMAIN-SUFFIX,shenzhentong.com
 DOMAIN-SUFFIX,sheui.com
 DOMAIN-SUFFIX,shfft.com
@@ -16841,6 +16861,7 @@ DOMAIN-SUFFIX,szhdy.com
 DOMAIN-SUFFIX,szhk.com
 DOMAIN-SUFFIX,szjlc.cn
 DOMAIN-SUFFIX,szlcsc.com
+DOMAIN-SUFFIX,szmc.net
 DOMAIN-SUFFIX,sznews.com
 DOMAIN-SUFFIX,szpgm.com
 DOMAIN-SUFFIX,szse.cn
@@ -18444,6 +18465,7 @@ DOMAIN-SUFFIX,youzhiyouxing.com
 DOMAIN-SUFFIX,youzu.com
 DOMAIN-SUFFIX,yowhale.com
 DOMAIN-SUFFIX,yoyojie.com
+DOMAIN-SUFFIX,yoyoticket.com
 DOMAIN-SUFFIX,yoyou.com
 DOMAIN-SUFFIX,ypppt.com
 DOMAIN-SUFFIX,yqb.com
