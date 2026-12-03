@@ -463,6 +463,7 @@ DOMAIN,95598.cn
 DOMAIN,95598pay.com
 DOMAIN,95ykf.com
 DOMAIN,962.net
+DOMAIN,96225.com
 DOMAIN,9718.com
 DOMAIN,97973.com
 DOMAIN,97ting.com
@@ -2654,6 +2655,8 @@ DOMAIN,cyagen.com
 DOMAIN,cyber-bay.cn
 DOMAIN,cyber-bay.com.cn
 DOMAIN,cybtc.com
+DOMAIN,cyctapp.cn
+DOMAIN,cyctapp.com
 DOMAIN,cydiabc.top
 DOMAIN,cyol.com
 DOMAIN,cyol.net
@@ -2982,6 +2985,7 @@ DOMAIN,dongchedi.com
 DOMAIN,dongchediapp.com
 DOMAIN,dongdianqiu.com
 DOMAIN,dongguantoday.com
+DOMAIN,dongguantong.com.cn
 DOMAIN,dongjiao.cc
 DOMAIN,dongjiaoapp.com
 DOMAIN,dongqiudi.com
@@ -3472,6 +3476,7 @@ DOMAIN,flyme.cn
 DOMAIN,flyme.com
 DOMAIN,flymeauto.com
 DOMAIN,fm365.com
+DOMAIN,fmetro.net
 DOMAIN,fn-mart.com
 DOMAIN,fnjiasu.com
 DOMAIN,fnnas.com
@@ -3620,6 +3625,7 @@ DOMAIN,fymallqa7.com
 DOMAIN,fymallqa9.com
 DOMAIN,fzaqjy.com
 DOMAIN,fzfinancing.com
+DOMAIN,fzmtr.com
 DOMAIN,fzwqq.com
 DOMAIN,g.163.com
 DOMAIN,g.click.taobao.com
@@ -3955,6 +3961,8 @@ DOMAIN,gzmtrticket.com
 DOMAIN,gztv.com
 DOMAIN,gzurl.cn
 DOMAIN,gzwanju.com
+DOMAIN,gzyct.com
+DOMAIN,gzyctyxgs.cn
 DOMAIN,gzyowin.com
 DOMAIN,h-adashx.ut.ele.me
 DOMAIN,h-adashx.ut.taobao.com
@@ -4133,6 +4141,7 @@ DOMAIN,hlgdata.com
 DOMAIN,hlzqgs.com
 DOMAIN,hm.baidu.com
 DOMAIN,hm.com.cn
+DOMAIN,hmhpay.com
 DOMAIN,hmma.baidu.com
 DOMAIN,hmxs.cn
 DOMAIN,hn-cbec.com
@@ -4393,6 +4402,11 @@ DOMAIN,hzchengdun.com
 DOMAIN,hzchengdun.net
 DOMAIN,hzdtv.tv
 DOMAIN,hzman.net
+DOMAIN,hzmetro.cn
+DOMAIN,hzmetro.com
+DOMAIN,hzmetro.com.cn
+DOMAIN,hzmetro.net
+DOMAIN,i-amtr.com
 DOMAIN,i.pki.goog
 DOMAIN,i.snssdk.com
 DOMAIN,i2oo.cn
@@ -6066,7 +6080,9 @@ DOMAIN,mti100.com
 DOMAIN,mtime.cn
 DOMAIN,mtime.com
 DOMAIN,mting.info
+DOMAIN,mtr.bj.cn
 DOMAIN,mtrace.qq.com
+DOMAIN,mtrsz.com.cn
 DOMAIN,mtyun.com
 DOMAIN,mucang.cn
 DOMAIN,mucfc.com
@@ -7276,6 +7292,7 @@ DOMAIN,shanbay.com
 DOMAIN,shang360.com
 DOMAIN,shangc.net
 DOMAIN,shanghaidisneyresort.com
+DOMAIN,shanghaipass.com.cn
 DOMAIN,shanghairc.com
 DOMAIN,shanghongbei.com
 DOMAIN,shangshi360.com
@@ -7687,6 +7704,7 @@ DOMAIN,szhdy.com
 DOMAIN,szhk.com
 DOMAIN,szjlc.cn
 DOMAIN,szlcsc.com
+DOMAIN,szlhtram.com
 DOMAIN,szmc.net
 DOMAIN,sznews.com
 DOMAIN,szpgm.com
@@ -9108,10 +9126,15 @@ DOMAIN,xkw.com
 DOMAIN,xlcx.cn
 DOMAIN,xmcdn.com
 DOMAIN,xmcimg.com
+DOMAIN,xmecard.com
+DOMAIN,xmgdjt.com.cn
+DOMAIN,xmgdjt.net
+DOMAIN,xmgdjt.net.cn
 DOMAIN,xmhouse.com
 DOMAIN,xmoj.tech
 DOMAIN,xn--7hvy28f.cn
 DOMAIN,xn--bnq297cix3a.cn
+DOMAIN,xn--ces58mzziik1c.com
 DOMAIN,xn--czrs0t4phtr3a.cn
 DOMAIN,xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
 DOMAIN,xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
@@ -9193,6 +9216,7 @@ DOMAIN,yahui.cc
 DOMAIN,yamaxun.cn
 DOMAIN,yamibo.com
 DOMAIN,yandex-ad.cn
+DOMAIN,yangct.cn
 DOMAIN,yangkeduo.com
 DOMAIN,yangshipin.cn
 DOMAIN,yangtse.com
@@ -10200,6 +10224,7 @@ DOMAIN-SUFFIX,95598.cn
 DOMAIN-SUFFIX,95598pay.com
 DOMAIN-SUFFIX,95ykf.com
 DOMAIN-SUFFIX,962.net
+DOMAIN-SUFFIX,96225.com
 DOMAIN-SUFFIX,9718.com
 DOMAIN-SUFFIX,97973.com
 DOMAIN-SUFFIX,97ting.com
@@ -12243,6 +12268,8 @@ DOMAIN-SUFFIX,cyagen.com
 DOMAIN-SUFFIX,cyber-bay.cn
 DOMAIN-SUFFIX,cyber-bay.com.cn
 DOMAIN-SUFFIX,cybtc.com
+DOMAIN-SUFFIX,cyctapp.cn
+DOMAIN-SUFFIX,cyctapp.com
 DOMAIN-SUFFIX,cydiabc.top
 DOMAIN-SUFFIX,cyol.com
 DOMAIN-SUFFIX,cyol.net
@@ -12536,6 +12563,7 @@ DOMAIN-SUFFIX,dongchedi.com
 DOMAIN-SUFFIX,dongchediapp.com
 DOMAIN-SUFFIX,dongdianqiu.com
 DOMAIN-SUFFIX,dongguantoday.com
+DOMAIN-SUFFIX,dongguantong.com.cn
 DOMAIN-SUFFIX,dongjiao.cc
 DOMAIN-SUFFIX,dongjiaoapp.com
 DOMAIN-SUFFIX,dongqiudi.com
@@ -13005,6 +13033,7 @@ DOMAIN-SUFFIX,flyme.cn
 DOMAIN-SUFFIX,flyme.com
 DOMAIN-SUFFIX,flymeauto.com
 DOMAIN-SUFFIX,fm365.com
+DOMAIN-SUFFIX,fmetro.net
 DOMAIN-SUFFIX,fn-mart.com
 DOMAIN-SUFFIX,fnjiasu.com
 DOMAIN-SUFFIX,fnnas.com
@@ -13149,6 +13178,7 @@ DOMAIN-SUFFIX,fymallqa7.com
 DOMAIN-SUFFIX,fymallqa9.com
 DOMAIN-SUFFIX,fzaqjy.com
 DOMAIN-SUFFIX,fzfinancing.com
+DOMAIN-SUFFIX,fzmtr.com
 DOMAIN-SUFFIX,fzwqq.com
 DOMAIN-SUFFIX,g.163.com
 DOMAIN-SUFFIX,g.click.taobao.com
@@ -13431,6 +13461,8 @@ DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gztv.com
 DOMAIN-SUFFIX,gzurl.cn
 DOMAIN-SUFFIX,gzwanju.com
+DOMAIN-SUFFIX,gzyct.com
+DOMAIN-SUFFIX,gzyctyxgs.cn
 DOMAIN-SUFFIX,gzyowin.com
 DOMAIN-SUFFIX,h-adashx.ut.ele.me
 DOMAIN-SUFFIX,h-adashx.ut.taobao.com
@@ -13608,6 +13640,7 @@ DOMAIN-SUFFIX,hlgdata.com
 DOMAIN-SUFFIX,hlzqgs.com
 DOMAIN-SUFFIX,hm.baidu.com
 DOMAIN-SUFFIX,hm.com.cn
+DOMAIN-SUFFIX,hmhpay.com
 DOMAIN-SUFFIX,hmma.baidu.com
 DOMAIN-SUFFIX,hmxs.cn
 DOMAIN-SUFFIX,hn-cbec.com
@@ -13866,6 +13899,11 @@ DOMAIN-SUFFIX,hzchengdun.com
 DOMAIN-SUFFIX,hzchengdun.net
 DOMAIN-SUFFIX,hzdtv.tv
 DOMAIN-SUFFIX,hzman.net
+DOMAIN-SUFFIX,hzmetro.cn
+DOMAIN-SUFFIX,hzmetro.com
+DOMAIN-SUFFIX,hzmetro.com.cn
+DOMAIN-SUFFIX,hzmetro.net
+DOMAIN-SUFFIX,i-amtr.com
 DOMAIN-SUFFIX,i.snssdk.com
 DOMAIN-SUFFIX,i2oo.cn
 DOMAIN-SUFFIX,i360mall.com
@@ -15439,7 +15477,9 @@ DOMAIN-SUFFIX,mti100.com
 DOMAIN-SUFFIX,mtime.cn
 DOMAIN-SUFFIX,mtime.com
 DOMAIN-SUFFIX,mting.info
+DOMAIN-SUFFIX,mtr.bj.cn
 DOMAIN-SUFFIX,mtrace.qq.com
+DOMAIN-SUFFIX,mtrsz.com.cn
 DOMAIN-SUFFIX,mtyun.com
 DOMAIN-SUFFIX,mucang.cn
 DOMAIN-SUFFIX,mucfc.com
@@ -16496,6 +16536,7 @@ DOMAIN-SUFFIX,shanbay.com
 DOMAIN-SUFFIX,shang360.com
 DOMAIN-SUFFIX,shangc.net
 DOMAIN-SUFFIX,shanghaidisneyresort.com
+DOMAIN-SUFFIX,shanghaipass.com.cn
 DOMAIN-SUFFIX,shanghairc.com
 DOMAIN-SUFFIX,shanghongbei.com
 DOMAIN-SUFFIX,shangshi360.com
@@ -16861,6 +16902,7 @@ DOMAIN-SUFFIX,szhdy.com
 DOMAIN-SUFFIX,szhk.com
 DOMAIN-SUFFIX,szjlc.cn
 DOMAIN-SUFFIX,szlcsc.com
+DOMAIN-SUFFIX,szlhtram.com
 DOMAIN-SUFFIX,szmc.net
 DOMAIN-SUFFIX,sznews.com
 DOMAIN-SUFFIX,szpgm.com
@@ -18233,10 +18275,15 @@ DOMAIN-SUFFIX,xkw.com
 DOMAIN-SUFFIX,xlcx.cn
 DOMAIN-SUFFIX,xmcdn.com
 DOMAIN-SUFFIX,xmcimg.com
+DOMAIN-SUFFIX,xmecard.com
+DOMAIN-SUFFIX,xmgdjt.com.cn
+DOMAIN-SUFFIX,xmgdjt.net
+DOMAIN-SUFFIX,xmgdjt.net.cn
 DOMAIN-SUFFIX,xmhouse.com
 DOMAIN-SUFFIX,xmoj.tech
 DOMAIN-SUFFIX,xn--7hvy28f.cn
 DOMAIN-SUFFIX,xn--bnq297cix3a.cn
+DOMAIN-SUFFIX,xn--ces58mzziik1c.com
 DOMAIN-SUFFIX,xn--czrs0t4phtr3a.cn
 DOMAIN-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
 DOMAIN-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
@@ -18315,6 +18362,7 @@ DOMAIN-SUFFIX,yahui.cc
 DOMAIN-SUFFIX,yamaxun.cn
 DOMAIN-SUFFIX,yamibo.com
 DOMAIN-SUFFIX,yandex-ad.cn
+DOMAIN-SUFFIX,yangct.cn
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,yangshipin.cn
 DOMAIN-SUFFIX,yangtse.com
