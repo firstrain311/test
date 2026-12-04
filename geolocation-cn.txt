@@ -894,7 +894,6 @@ DOMAIN,amzndns-cn.com
 DOMAIN,amzndns-cn.net
 DOMAIN,analog.com
 DOMAIN,analytics.163.com
-DOMAIN,analytics.tiktok.com
 DOMAIN,anav.com
 DOMAIN,ancientbooks.cn
 DOMAIN,andfx.cn
@@ -3061,7 +3060,6 @@ DOMAIN,drmcmm.baidu.com
 DOMAIN,drp321.com
 DOMAIN,druid.vip
 DOMAIN,drvceo.com
-DOMAIN,dt.dbankcloud.ru
 DOMAIN,dtsbc.com.cn
 DOMAIN,dtstatic.com
 DOMAIN,du8.ltd
@@ -4208,7 +4206,6 @@ DOMAIN,htcases.com
 DOMAIN,hteacher.net
 DOMAIN,htjsq.com
 DOMAIN,htjsq.mobi
-DOMAIN,htrace.wetvinfo.com
 DOMAIN,htsc.com.cn
 DOMAIN,htsec.com
 DOMAIN,httpdns-api.aliyuncs.com
@@ -10626,7 +10623,6 @@ DOMAIN-SUFFIX,amzndns-cn.com
 DOMAIN-SUFFIX,amzndns-cn.net
 DOMAIN-SUFFIX,analog.com
 DOMAIN-SUFFIX,analytics.163.com
-DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,anav.com
 DOMAIN-SUFFIX,ancientbooks.cn
 DOMAIN-SUFFIX,andfx.cn
@@ -12628,7 +12624,6 @@ DOMAIN-SUFFIX,drmcmm.baidu.com
 DOMAIN-SUFFIX,drp321.com
 DOMAIN-SUFFIX,druid.vip
 DOMAIN-SUFFIX,drvceo.com
-DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,dtsbc.com.cn
 DOMAIN-SUFFIX,dtstatic.com
 DOMAIN-SUFFIX,du8.ltd
@@ -13705,7 +13700,6 @@ DOMAIN-SUFFIX,htcases.com
 DOMAIN-SUFFIX,hteacher.net
 DOMAIN-SUFFIX,htjsq.com
 DOMAIN-SUFFIX,htjsq.mobi
-DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,htsc.com.cn
 DOMAIN-SUFFIX,htsec.com
 DOMAIN-SUFFIX,httpdns-api.aliyuncs.com
