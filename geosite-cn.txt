@@ -6979,8 +6979,6 @@ DOMAIN,qwdjapp.com
 DOMAIN,qweather.com
 DOMAIN,qweather.net
 DOMAIN,qweatherapi.com
-DOMAIN,qwen.ai
-DOMAIN,qwenlm.ai
 DOMAIN,qwps.cn
 DOMAIN,qy.net
 DOMAIN,qyer.com
@@ -16282,8 +16280,6 @@ DOMAIN-SUFFIX,qwdjapp.com
 DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwps.cn
 DOMAIN-SUFFIX,qy.net
 DOMAIN-SUFFIX,qyer.com
