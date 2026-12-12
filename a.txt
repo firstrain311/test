@@ -1,3 +1,4 @@
+DOMAIN,ghfast.top
 DOMAIN,playclient.douyucdn.cn
 DOMAIN,apiv2.douyucdn.cn
 DOMAIN,apiv3.douyucdn.cn
