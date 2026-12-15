@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ghfast.top",
+        "playclient.douyucdn.cn",
+        "apiv2.douyucdn.cn",
+        "apiv3.douyucdn.cn",
+        "mconf.douyucdn.cn",
+        "capi.douyucdn.cn"
+      ]
+    }
+  ]
+}
