@@ -4,6 +4,10 @@ DOMAIN-SUFFIX,dm.wo.com.cn
 DOMAIN-SUFFIX,zzhc.vnet.cn
 DOMAIN-SUFFIX,typdm.tydevice.com
 DOMAIN-SUFFIX,chat.bilibili.com
+IP-CIDR,117.134.71.39/32
+IP-CIDR,117.134.71.81/32
+IP-CIDR,114.80.36.185/32
+IP-CIDR,106.120.143.227/32
 DOMAIN-SUFFIX,feedbackws.fe.apple-dns.cn
 DOMAIN-SUFFIX,securemetrics.apple.com.cn
 DOMAIN-SUFFIX,feedbackws.icloud.com.cn
