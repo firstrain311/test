@@ -1016,6 +1016,7 @@ DOMAIN,appletv4.com.cn
 DOMAIN,applogcdn.com
 DOMAIN,applysquare.com
 DOMAIN,applysquare.net
+DOMAIN,appmiaoda.com
 DOMAIN,appracle.com
 DOMAIN,apps.mzstatic.com
 DOMAIN,apps5.oingo.com
@@ -5983,6 +5984,7 @@ DOMAIN,mnc015.mcc460.pub.3gppnetwork.org
 DOMAIN,mncmsidlab1.cn
 DOMAIN,mndqlib.net
 DOMAIN,mnw.cn
+DOMAIN,moark.com
 DOMAIN,mob.com
 DOMAIN,mobads-logs.baidu.com
 DOMAIN,mobads-pre-config.cdn.bcebos.com
@@ -7723,6 +7725,7 @@ DOMAIN,t1y5.com
 DOMAIN,t3go.cn
 DOMAIN,t8tms.com
 DOMAIN,t9tms.com
+DOMAIN,tabbit.com
 DOMAIN,tac.googleapis.com
 DOMAIN,tacool.com
 DOMAIN,tadu.com
@@ -10735,6 +10738,7 @@ DOMAIN-SUFFIX,appletv4.com.cn
 DOMAIN-SUFFIX,applogcdn.com
 DOMAIN-SUFFIX,applysquare.com
 DOMAIN-SUFFIX,applysquare.net
+DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,appracle.com
 DOMAIN-SUFFIX,appserviceenvironment.cn
 DOMAIN-SUFFIX,appsimg.com
@@ -15388,6 +15392,7 @@ DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mncmsidlab1.cn
 DOMAIN-SUFFIX,mndqlib.net
 DOMAIN-SUFFIX,mnw.cn
+DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,mobads-logs.baidu.com
 DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com
@@ -16922,6 +16927,7 @@ DOMAIN-SUFFIX,t1y5.com
 DOMAIN-SUFFIX,t3go.cn
 DOMAIN-SUFFIX,t8tms.com
 DOMAIN-SUFFIX,t9tms.com
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tacool.com
 DOMAIN-SUFFIX,tadu.com
 DOMAIN-SUFFIX,tai3.cn
