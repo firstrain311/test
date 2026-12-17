@@ -885,6 +885,7 @@ DOMAIN,ami-alliance.org.cn
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api-search-edge.apps.apple.com
 DOMAIN,amp-api-updates.apps.apple.com
@@ -7165,6 +7166,7 @@ DOMAIN,samsungcloudcn.com
 DOMAIN,samsungeshop.com.cn
 DOMAIN,samsunghealthcn.com
 DOMAIN,sandai.net
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,sandisk.cn
 DOMAIN,sangfor.com.cn
 DOMAIN,sanguosha.cn
