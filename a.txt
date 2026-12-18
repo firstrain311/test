@@ -1,4 +1,4 @@
-DOMAIN,ghfast.top
+DOMAIN,ghproxy.io
 DOMAIN,playclient.douyucdn.cn
 DOMAIN,apiv2.douyucdn.cn
 DOMAIN,apiv3.douyucdn.cn
