@@ -3470,6 +3470,8 @@ DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,fixdown.com
 DOMAIN,fjctyiptv.cn
 DOMAIN,fjsen.com
+DOMAIN,flashcat.cloud
+DOMAIN,flashduty.com
 DOMAIN,flgff.cn
 DOMAIN,fliggy.com
 DOMAIN,flowus.cn
@@ -13032,6 +13034,8 @@ DOMAIN-SUFFIX,finzfin.com
 DOMAIN-SUFFIX,fixdown.com
 DOMAIN-SUFFIX,fjctyiptv.cn
 DOMAIN-SUFFIX,fjsen.com
+DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flgff.cn
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,flowus.cn
