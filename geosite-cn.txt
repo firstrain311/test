@@ -4138,6 +4138,7 @@ DOMAIN,hismarttv.com
 DOMAIN,hitevision-solutions.com
 DOMAIN,hitv.com
 DOMAIN,hiu58.cn
+DOMAIN,hivoice.cn
 DOMAIN,hiyd.com
 DOMAIN,hjapi.com
 DOMAIN,hjfile.cn
@@ -5766,6 +5767,7 @@ DOMAIN,marketing.alibaba.com
 DOMAIN,markji.com
 DOMAIN,marscode.cn
 DOMAIN,marscode.com.cn
+DOMAIN,marvis.qq.com
 DOMAIN,mashangfangxin.com
 DOMAIN,mashort.cn
 DOMAIN,mastercard.cn
@@ -5935,6 +5937,8 @@ DOMAIN,mijia.tech
 DOMAIN,mijisou.com
 DOMAIN,mikecrm.com
 DOMAIN,mil.cn
+DOMAIN,mimo.mi.com
+DOMAIN,mimo.xiaomi.com
 DOMAIN,minapp.com
 DOMAIN,mincdn.com
 DOMAIN,mindspore.cn
@@ -7603,6 +7607,7 @@ DOMAIN,steamchina.com
 DOMAIN,steampowered.com.8686c.com
 DOMAIN,steampp.net
 DOMAIN,steamstatic.com.8686c.com
+DOMAIN,stepfun.com
 DOMAIN,stkfanli.com
 DOMAIN,stmicroelectronics.com.cn
 DOMAIN,sto-express.cn
@@ -8357,6 +8362,7 @@ DOMAIN,uniscan.cn
 DOMAIN,unisdigital.com
 DOMAIN,unisemicon.com
 DOMAIN,unisoc.com
+DOMAIN,unisound.com
 DOMAIN,unispc.com
 DOMAIN,uniswdc.com
 DOMAIN,unity.cn
@@ -8789,6 +8795,7 @@ DOMAIN,wenxiaozhan.cn
 DOMAIN,wenxiaozhan.com
 DOMAIN,wenxiaozhan.net
 DOMAIN,wenxin-ge.com
+DOMAIN,wenxin.baidu.com
 DOMAIN,werepository.com.cn
 DOMAIN,west.cn
 DOMAIN,west95582.com
@@ -9304,7 +9311,6 @@ DOMAIN,yiwan.com
 DOMAIN,yiwanzhushou.com
 DOMAIN,yixc.com
 DOMAIN,yixi.tv
-DOMAIN,yiyan.baidu.com
 DOMAIN,yiyaojd.com
 DOMAIN,yiyouliao.com
 DOMAIN,yizhibo.com
@@ -9470,6 +9476,7 @@ DOMAIN,yunxindns.com
 DOMAIN,yunxinfw.com
 DOMAIN,yunxiu.com
 DOMAIN,yunzhijia.com
+DOMAIN,yunzhisheng.cn
 DOMAIN,yunzhuxue.com
 DOMAIN,yupao.com
 DOMAIN,yupaowang.com
@@ -13645,6 +13652,7 @@ DOMAIN-SUFFIX,hismarttv.com
 DOMAIN-SUFFIX,hitevision-solutions.com
 DOMAIN-SUFFIX,hitv.com
 DOMAIN-SUFFIX,hiu58.cn
+DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,hiyd.com
 DOMAIN-SUFFIX,hjapi.com
 DOMAIN-SUFFIX,hjfile.cn
@@ -15187,6 +15195,7 @@ DOMAIN-SUFFIX,marketing.alibaba.com
 DOMAIN-SUFFIX,markji.com
 DOMAIN-SUFFIX,marscode.cn
 DOMAIN-SUFFIX,marscode.com.cn
+DOMAIN-SUFFIX,marvis.qq.com
 DOMAIN-SUFFIX,mashangfangxin.com
 DOMAIN-SUFFIX,mashort.cn
 DOMAIN-SUFFIX,mastercard.cn
@@ -15350,6 +15359,8 @@ DOMAIN-SUFFIX,mijia.tech
 DOMAIN-SUFFIX,mijisou.com
 DOMAIN-SUFFIX,mikecrm.com
 DOMAIN-SUFFIX,mil.cn
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,minapp.com
 DOMAIN-SUFFIX,mincdn.com
 DOMAIN-SUFFIX,mindspore.cn
@@ -16838,6 +16849,7 @@ DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steampowered.com.8686c.com
 DOMAIN-SUFFIX,steampp.net
 DOMAIN-SUFFIX,steamstatic.com.8686c.com
+DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,stkfanli.com
 DOMAIN-SUFFIX,stmicroelectronics.com.cn
 DOMAIN-SUFFIX,sto-express.cn
@@ -17550,6 +17562,7 @@ DOMAIN-SUFFIX,uniscan.cn
 DOMAIN-SUFFIX,unisdigital.com
 DOMAIN-SUFFIX,unisemicon.com
 DOMAIN-SUFFIX,unisoc.com
+DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,unispc.com
 DOMAIN-SUFFIX,uniswdc.com
 DOMAIN-SUFFIX,unity.cn
@@ -17961,6 +17974,7 @@ DOMAIN-SUFFIX,wenxiaozhan.cn
 DOMAIN-SUFFIX,wenxiaozhan.com
 DOMAIN-SUFFIX,wenxiaozhan.net
 DOMAIN-SUFFIX,wenxin-ge.com
+DOMAIN-SUFFIX,wenxin.baidu.com
 DOMAIN-SUFFIX,werepository.com.cn
 DOMAIN-SUFFIX,west.cn
 DOMAIN-SUFFIX,west95582.com
@@ -18457,7 +18471,6 @@ DOMAIN-SUFFIX,yiwan.com
 DOMAIN-SUFFIX,yiwanzhushou.com
 DOMAIN-SUFFIX,yixc.com
 DOMAIN-SUFFIX,yixi.tv
-DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,yiyaojd.com
 DOMAIN-SUFFIX,yiyouliao.com
 DOMAIN-SUFFIX,yizhibo.com
@@ -18622,6 +18635,7 @@ DOMAIN-SUFFIX,yunxindns.com
 DOMAIN-SUFFIX,yunxinfw.com
 DOMAIN-SUFFIX,yunxiu.com
 DOMAIN-SUFFIX,yunzhijia.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 DOMAIN-SUFFIX,yunzhuxue.com
 DOMAIN-SUFFIX,yupao.com
 DOMAIN-SUFFIX,yupaowang.com
