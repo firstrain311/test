@@ -1986,6 +1986,7 @@ DOMAIN,chaindd.com
 DOMAIN,chainedbox.com
 DOMAIN,chainnode.com
 DOMAIN,chaip.me
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN,changanfunds.com
 DOMAIN,changba.com
 DOMAIN,changdunovel.com
@@ -3694,6 +3695,7 @@ DOMAIN,geekpark.net
 DOMAIN,geektool.top
 DOMAIN,geely.com
 DOMAIN,geetest.com
+DOMAIN,geevisit.com
 DOMAIN,geforce.cn
 DOMAIN,gefund.com.cn
 DOMAIN,gei6.com
@@ -3866,6 +3868,7 @@ DOMAIN,gs-loc.apple.com
 DOMAIN,gsadds.com
 DOMAIN,gsctyiptv.cn
 DOMAIN,gseen.com
+DOMAIN,gsensebot.com
 DOMAIN,gsgh.cn
 DOMAIN,gsjtyiptv.cn
 DOMAIN,gslbdns.com
@@ -11666,6 +11669,7 @@ DOMAIN-SUFFIX,chaindd.com
 DOMAIN-SUFFIX,chainedbox.com
 DOMAIN-SUFFIX,chainnode.com
 DOMAIN-SUFFIX,chaip.me
+DOMAIN-SUFFIX,challenges.cloudflare-cn.com
 DOMAIN-SUFFIX,changanfunds.com
 DOMAIN-SUFFIX,changba.com
 DOMAIN-SUFFIX,changdunovel.com
@@ -13258,6 +13262,7 @@ DOMAIN-SUFFIX,geekpark.net
 DOMAIN-SUFFIX,geektool.top
 DOMAIN-SUFFIX,geely.com
 DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,geforce.cn
 DOMAIN-SUFFIX,gefund.com.cn
 DOMAIN-SUFFIX,gei6.com
@@ -13406,6 +13411,7 @@ DOMAIN-SUFFIX,grzq.com
 DOMAIN-SUFFIX,gsadds.com
 DOMAIN-SUFFIX,gsctyiptv.cn
 DOMAIN-SUFFIX,gseen.com
+DOMAIN-SUFFIX,gsensebot.com
 DOMAIN-SUFFIX,gsgh.cn
 DOMAIN-SUFFIX,gsjtyiptv.cn
 DOMAIN-SUFFIX,gslbdns.com
@@ -16346,6 +16352,8 @@ DOMAIN-SUFFIX,realme.com
 DOMAIN-SUFFIX,realme.net
 DOMAIN-SUFFIX,realmebbs.com
 DOMAIN-SUFFIX,realmemobile.com
+DOMAIN-SUFFIX,recaptcha-cn.net
+DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,reckittbenckiser.cn
 DOMAIN-SUFFIX,reckittbenckiser.com.cn
 DOMAIN-SUFFIX,redcross.org.cn
