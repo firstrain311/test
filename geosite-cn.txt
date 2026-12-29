@@ -701,6 +701,7 @@ DOMAIN,aihst8.com
 DOMAIN,aihuishou.com
 DOMAIN,aiketour.com
 DOMAIN,aiops.com
+DOMAIN,aipage.cn
 DOMAIN,aipage.com
 DOMAIN,aipai.com
 DOMAIN,aiqicha.baidu.com
@@ -840,6 +841,12 @@ DOMAIN,allday.work
 DOMAIN,allflow.cn
 DOMAIN,allhistory.com
 DOMAIN,alloyteam.com
+DOMAIN,allsaints.group
+DOMAIN,allsaints.site
+DOMAIN,allsaints.tv
+DOMAIN,allsaintsapp.cn
+DOMAIN,allsaintsm.com
+DOMAIN,allsaintsmusic.com
 DOMAIN,allwinnertech.com
 DOMAIN,allyes.com
 DOMAIN,alog.umeng.com
@@ -1045,6 +1052,11 @@ DOMAIN,asklib.com
 DOMAIN,asklink.com
 DOMAIN,asktug.com
 DOMAIN,asmlink.cn
+DOMAIN,asofme.cn
+DOMAIN,asofme.com
+DOMAIN,asofone.cn
+DOMAIN,asofone.com
+DOMAIN,asofone.xyz
 DOMAIN,aspect-upush.umeng.com
 DOMAIN,assets1.xboxlive.cn
 DOMAIN,assets2.xboxlive.cn
@@ -1191,6 +1203,7 @@ DOMAIN,baidufree.com
 DOMAIN,baidupan.com
 DOMAIN,baidupcs.com
 DOMAIN,baidustatic.com
+DOMAIN,baiduyijian.com
 DOMAIN,baiduyuncdn.cn
 DOMAIN,baiduyuncdn.com
 DOMAIN,baiduyuncdn.net
@@ -1258,6 +1271,7 @@ DOMAIN,bce-cdn.cn
 DOMAIN,bce-cdn.com
 DOMAIN,bce-cdn.net
 DOMAIN,bcebos.com
+DOMAIN,bcehost.com
 DOMAIN,bcelive.com
 DOMAIN,bcfmglobal.com
 DOMAIN,bcvbw.com
@@ -1777,6 +1791,7 @@ DOMAIN,cczq.com
 DOMAIN,cczq.net
 DOMAIN,cd120.com
 DOMAIN,cd120.info
+DOMAIN,cddyjy.com
 DOMAIN,cdkeynogap.com
 DOMAIN,cdn-ali.content.steamchina.com
 DOMAIN,cdn-cn.apple-mapkit.com
@@ -1978,6 +1993,7 @@ DOMAIN,cg3da.com
 DOMAIN,cgames.com
 DOMAIN,cgbchina.com.cn
 DOMAIN,cgigc.com.cn
+DOMAIN,cgsan.com
 DOMAIN,cgws.com
 DOMAIN,cgyouxi.com
 DOMAIN,ch.com
@@ -2001,6 +2017,7 @@ DOMAIN,chaoxing.com
 DOMAIN,chaoxingv.com
 DOMAIN,chashebao.com
 DOMAIN,chaspark.com
+DOMAIN,chat.baidu.com
 DOMAIN,chat.top
 DOMAIN,chatdrama.cn
 DOMAIN,chatdrama.net
@@ -2359,6 +2376,7 @@ DOMAIN,cmpay.com
 DOMAIN,cmread.com
 DOMAIN,cmvideo.cn
 DOMAIN,cn-beijing.aliyuncs.com
+DOMAIN,cn-beijing.maas.aliyuncs.com
 DOMAIN,cn-cdn1.skymansion.net
 DOMAIN,cn-chengdu.aliyuncs.com
 DOMAIN,cn-guangzhou.aliyuncs.com
@@ -2667,6 +2685,7 @@ DOMAIN,cyctapp.com
 DOMAIN,cydiabc.top
 DOMAIN,cyol.com
 DOMAIN,cyol.net
+DOMAIN,cysuo.com
 DOMAIN,cyts.com
 DOMAIN,cytxl.com.cn
 DOMAIN,cyzone.cn
@@ -2709,6 +2728,7 @@ DOMAIN,daojia.com
 DOMAIN,daotudashi.com
 DOMAIN,daovoice.io
 DOMAIN,dartsearch-cn.net
+DOMAIN,dashscope.aliyuncs.com
 DOMAIN,data.mistat.india.xiaomi.com
 DOMAIN,data.mistat.intl.xiaomi.com
 DOMAIN,data.mistat.rus.xiaomi.com
@@ -2814,6 +2834,7 @@ DOMAIN,designkit.cn
 DOMAIN,dettol.com.cn
 DOMAIN,develenv.com
 DOMAIN,developer.microsoft.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,devui.design
@@ -3011,6 +3032,7 @@ DOMAIN,douban.fm
 DOMAIN,doubanio.com
 DOMAIN,doubao-dev.com
 DOMAIN,doubao.com
+DOMAIN,doubao.link
 DOMAIN,doubaoapps.com
 DOMAIN,doubaocdn.com
 DOMAIN,doubleclick-cn.net
@@ -5153,6 +5175,7 @@ DOMAIN,kcbebank.com
 DOMAIN,kcdnvip.com
 DOMAIN,kcttpa.com
 DOMAIN,kd100.com
+DOMAIN,kdgalaxy.com
 DOMAIN,kdocs.cn
 DOMAIN,kdslife.com
 DOMAIN,ke.com
@@ -5949,6 +5972,7 @@ DOMAIN,mingxuan.store
 DOMAIN,mingyuanfund.com
 DOMAIN,mingyuanyun.com
 DOMAIN,minhangshi.com
+DOMAIN,minimax.cn
 DOMAIN,minimaxi.com
 DOMAIN,miniso.cn
 DOMAIN,minisohome.cn
@@ -6009,6 +6033,7 @@ DOMAIN,modelarts-infer.com
 DOMAIN,modelarts-maas.cn
 DOMAIN,modelarts-maas.com
 DOMAIN,modelers.cn
+DOMAIN,modelscope.cn
 DOMAIN,modernjs.cn
 DOMAIN,modex.com.cn
 DOMAIN,moedu.com
@@ -6851,6 +6876,7 @@ DOMAIN,qianuni.com
 DOMAIN,qianwen.aliyun.com
 DOMAIN,qianwen.com
 DOMAIN,qianwenai.com
+DOMAIN,qianwenaiapi.com
 DOMAIN,qianxin.com
 DOMAIN,qianxincdn.com
 DOMAIN,qianxuecloud.com
@@ -7077,8 +7103,10 @@ DOMAIN,roblox.qq.com
 DOMAIN,robloxdev.cn
 DOMAIN,robomaster.com
 DOMAIN,roboneo.com
+DOMAIN,roborock.cn
 DOMAIN,roborock.com
 DOMAIN,rock-chips.com
+DOMAIN,rockrobo.cn
 DOMAIN,rockyenglish.com
 DOMAIN,roco.qq.com
 DOMAIN,rong360.com
@@ -7402,6 +7430,7 @@ DOMAIN,shzq.com
 DOMAIN,si12333.cn
 DOMAIN,sichuanair.com
 DOMAIN,sifou.com
+DOMAIN,siliconflow.cn
 DOMAIN,simei8.com
 DOMAIN,simuwang.com
 DOMAIN,sina.cn
@@ -7910,6 +7939,7 @@ DOMAIN,tencentcloud.com
 DOMAIN,tencentcloudapi.com
 DOMAIN,tencentcloudclub.com
 DOMAIN,tencentcloudcr.com
+DOMAIN,tencentcloudmaas.com
 DOMAIN,tencentcloudmarket.com
 DOMAIN,tencentcloudns.com
 DOMAIN,tencentcloudsec.com
@@ -7928,6 +7958,7 @@ DOMAIN,tencenteiam.com
 DOMAIN,tencentelasticsearch.com
 DOMAIN,tencentid.com
 DOMAIN,tencentidentity.com
+DOMAIN,tencentmaas.com
 DOMAIN,tencentmiying.com
 DOMAIN,tencentmusic.com
 DOMAIN,tencentproxy.com
@@ -9304,6 +9335,7 @@ DOMAIN,yinhang123.net
 DOMAIN,yinxiang.com
 DOMAIN,yinyuetai.com
 DOMAIN,yinzhaowang.com
+DOMAIN,yiqiaigc.com
 DOMAIN,yiqianbao.com
 DOMAIN,yiqifa.com
 DOMAIN,yiqifa.org
@@ -9314,6 +9346,7 @@ DOMAIN,yiwan.com
 DOMAIN,yiwanzhushou.com
 DOMAIN,yixc.com
 DOMAIN,yixi.tv
+DOMAIN,yiyan.baidu.com
 DOMAIN,yiyaojd.com
 DOMAIN,yiyouliao.com
 DOMAIN,yizhibo.com
@@ -9686,6 +9719,7 @@ DOMAIN,zjol.com.cn
 DOMAIN,zjshulong.com
 DOMAIN,zjstv.com
 DOMAIN,zjxhedu.com
+DOMAIN,zjxingyun.xin
 DOMAIN,zjytxd.cn
 DOMAIN,zjytxp.cn
 DOMAIN,zjzs.net
@@ -10462,6 +10496,7 @@ DOMAIN-SUFFIX,aihst8.com
 DOMAIN-SUFFIX,aihuishou.com
 DOMAIN-SUFFIX,aiketour.com
 DOMAIN-SUFFIX,aiops.com
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aipai.com
 DOMAIN-SUFFIX,aiqicha.baidu.com
@@ -10600,6 +10635,12 @@ DOMAIN-SUFFIX,allday.work
 DOMAIN-SUFFIX,allflow.cn
 DOMAIN-SUFFIX,allhistory.com
 DOMAIN-SUFFIX,alloyteam.com
+DOMAIN-SUFFIX,allsaints.group
+DOMAIN-SUFFIX,allsaints.site
+DOMAIN-SUFFIX,allsaints.tv
+DOMAIN-SUFFIX,allsaintsapp.cn
+DOMAIN-SUFFIX,allsaintsm.com
+DOMAIN-SUFFIX,allsaintsmusic.com
 DOMAIN-SUFFIX,allwinnertech.com
 DOMAIN-SUFFIX,allyes.com
 DOMAIN-SUFFIX,alog.umeng.com
@@ -10777,6 +10818,11 @@ DOMAIN-SUFFIX,asklib.com
 DOMAIN-SUFFIX,asklink.com
 DOMAIN-SUFFIX,asktug.com
 DOMAIN-SUFFIX,asmlink.cn
+DOMAIN-SUFFIX,asofme.cn
+DOMAIN-SUFFIX,asofme.com
+DOMAIN-SUFFIX,asofone.cn
+DOMAIN-SUFFIX,asofone.com
+DOMAIN-SUFFIX,asofone.xyz
 DOMAIN-SUFFIX,aspect-upush.umeng.com
 DOMAIN-SUFFIX,assoc-amazon.cn
 DOMAIN-SUFFIX,assp.sohu.com
@@ -10913,6 +10959,7 @@ DOMAIN-SUFFIX,baidufree.com
 DOMAIN-SUFFIX,baidupan.com
 DOMAIN-SUFFIX,baidupcs.com
 DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.cn
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
@@ -10980,6 +11027,7 @@ DOMAIN-SUFFIX,bce-cdn.cn
 DOMAIN-SUFFIX,bce-cdn.com
 DOMAIN-SUFFIX,bce-cdn.net
 DOMAIN-SUFFIX,bcebos.com
+DOMAIN-SUFFIX,bcehost.com
 DOMAIN-SUFFIX,bcelive.com
 DOMAIN-SUFFIX,bcfmglobal.com
 DOMAIN-SUFFIX,bcvbw.com
@@ -11481,6 +11529,7 @@ DOMAIN-SUFFIX,cczq.com
 DOMAIN-SUFFIX,cczq.net
 DOMAIN-SUFFIX,cd120.com
 DOMAIN-SUFFIX,cd120.info
+DOMAIN-SUFFIX,cddyjy.com
 DOMAIN-SUFFIX,cdkeynogap.com
 DOMAIN-SUFFIX,cdn-go.cn
 DOMAIN-SUFFIX,cdn.jetbrains.com
@@ -11661,6 +11710,7 @@ DOMAIN-SUFFIX,cg3da.com
 DOMAIN-SUFFIX,cgames.com
 DOMAIN-SUFFIX,cgbchina.com.cn
 DOMAIN-SUFFIX,cgigc.com.cn
+DOMAIN-SUFFIX,cgsan.com
 DOMAIN-SUFFIX,cgws.com
 DOMAIN-SUFFIX,cgyouxi.com
 DOMAIN-SUFFIX,ch.com
@@ -11684,6 +11734,7 @@ DOMAIN-SUFFIX,chaoxing.com
 DOMAIN-SUFFIX,chaoxingv.com
 DOMAIN-SUFFIX,chashebao.com
 DOMAIN-SUFFIX,chaspark.com
+DOMAIN-SUFFIX,chat.baidu.com
 DOMAIN-SUFFIX,chat.top
 DOMAIN-SUFFIX,chatdrama.cn
 DOMAIN-SUFFIX,chatdrama.net
@@ -12021,6 +12072,7 @@ DOMAIN-SUFFIX,cmread.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cn
 DOMAIN-SUFFIX,cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
 DOMAIN-SUFFIX,cn-cdn1.skymansion.net
 DOMAIN-SUFFIX,cn-chengdu.aliyuncs.com
 DOMAIN-SUFFIX,cn-guangzhou.aliyuncs.com
@@ -12298,6 +12350,7 @@ DOMAIN-SUFFIX,cyctapp.com
 DOMAIN-SUFFIX,cydiabc.top
 DOMAIN-SUFFIX,cyol.com
 DOMAIN-SUFFIX,cyol.net
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,cyts.com
 DOMAIN-SUFFIX,cytxl.com.cn
 DOMAIN-SUFFIX,cyzone.cn
@@ -12339,6 +12392,7 @@ DOMAIN-SUFFIX,daogou.ai
 DOMAIN-SUFFIX,daojia.com
 DOMAIN-SUFFIX,daotudashi.com
 DOMAIN-SUFFIX,daovoice.io
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
 DOMAIN-SUFFIX,data.mistat.india.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
@@ -12607,6 +12661,7 @@ DOMAIN-SUFFIX,douban.fm
 DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubo03.com
@@ -14618,6 +14673,7 @@ DOMAIN-SUFFIX,kcbebank.com
 DOMAIN-SUFFIX,kcdnvip.com
 DOMAIN-SUFFIX,kcttpa.com
 DOMAIN-SUFFIX,kd100.com
+DOMAIN-SUFFIX,kdgalaxy.com
 DOMAIN-SUFFIX,kdocs.cn
 DOMAIN-SUFFIX,kdslife.com
 DOMAIN-SUFFIX,ke.com
@@ -15374,6 +15430,7 @@ DOMAIN-SUFFIX,mingxuan.store
 DOMAIN-SUFFIX,mingyuanfund.com
 DOMAIN-SUFFIX,mingyuanyun.com
 DOMAIN-SUFFIX,minhangshi.com
+DOMAIN-SUFFIX,minimax.cn
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,miniso.cn
 DOMAIN-SUFFIX,minisohome.cn
@@ -15431,6 +15488,7 @@ DOMAIN-SUFFIX,modelarts-infer.com
 DOMAIN-SUFFIX,modelarts-maas.cn
 DOMAIN-SUFFIX,modelarts-maas.com
 DOMAIN-SUFFIX,modelers.cn
+DOMAIN-SUFFIX,modelscope.cn
 DOMAIN-SUFFIX,modernjs.cn
 DOMAIN-SUFFIX,modex.com.cn
 DOMAIN-SUFFIX,moedu.com
@@ -16176,6 +16234,7 @@ DOMAIN-SUFFIX,qianuni.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qianwenaiapi.com
 DOMAIN-SUFFIX,qianxin.com
 DOMAIN-SUFFIX,qianxincdn.com
 DOMAIN-SUFFIX,qianxuecloud.com
@@ -16387,8 +16446,10 @@ DOMAIN-SUFFIX,roblox.qq.com
 DOMAIN-SUFFIX,robloxdev.cn
 DOMAIN-SUFFIX,robomaster.com
 DOMAIN-SUFFIX,roboneo.com
+DOMAIN-SUFFIX,roborock.cn
 DOMAIN-SUFFIX,roborock.com
 DOMAIN-SUFFIX,rock-chips.com
+DOMAIN-SUFFIX,rockrobo.cn
 DOMAIN-SUFFIX,rockyenglish.com
 DOMAIN-SUFFIX,roco.qq.com
 DOMAIN-SUFFIX,rong360.com
@@ -16663,6 +16724,7 @@ DOMAIN-SUFFIX,shzq.com
 DOMAIN-SUFFIX,si12333.cn
 DOMAIN-SUFFIX,sichuanair.com
 DOMAIN-SUFFIX,sifou.com
+DOMAIN-SUFFIX,siliconflow.cn
 DOMAIN-SUFFIX,simei8.com
 DOMAIN-SUFFIX,simuwang.com
 DOMAIN-SUFFIX,sina.cn
@@ -17126,6 +17188,7 @@ DOMAIN-SUFFIX,tencentcloud.com
 DOMAIN-SUFFIX,tencentcloudapi.com
 DOMAIN-SUFFIX,tencentcloudclub.com
 DOMAIN-SUFFIX,tencentcloudcr.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
 DOMAIN-SUFFIX,tencentcloudns.com
 DOMAIN-SUFFIX,tencentcloudsec.com
@@ -17144,6 +17207,7 @@ DOMAIN-SUFFIX,tencenteiam.com
 DOMAIN-SUFFIX,tencentelasticsearch.com
 DOMAIN-SUFFIX,tencentid.com
 DOMAIN-SUFFIX,tencentidentity.com
+DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmiying.com
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,tencentproxy.com
@@ -18469,6 +18533,7 @@ DOMAIN-SUFFIX,yinhang123.net
 DOMAIN-SUFFIX,yinxiang.com
 DOMAIN-SUFFIX,yinyuetai.com
 DOMAIN-SUFFIX,yinzhaowang.com
+DOMAIN-SUFFIX,yiqiaigc.com
 DOMAIN-SUFFIX,yiqianbao.com
 DOMAIN-SUFFIX,yiqifa.com
 DOMAIN-SUFFIX,yiqifa.org
@@ -18479,6 +18544,7 @@ DOMAIN-SUFFIX,yiwan.com
 DOMAIN-SUFFIX,yiwanzhushou.com
 DOMAIN-SUFFIX,yixc.com
 DOMAIN-SUFFIX,yixi.tv
+DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,yiyaojd.com
 DOMAIN-SUFFIX,yiyouliao.com
 DOMAIN-SUFFIX,yizhibo.com
@@ -18850,6 +18916,7 @@ DOMAIN-SUFFIX,zjol.com.cn
 DOMAIN-SUFFIX,zjshulong.com
 DOMAIN-SUFFIX,zjstv.com
 DOMAIN-SUFFIX,zjxhedu.com
+DOMAIN-SUFFIX,zjxingyun.xin
 DOMAIN-SUFFIX,zjytxd.cn
 DOMAIN-SUFFIX,zjytxp.cn
 DOMAIN-SUFFIX,zjzs.net
